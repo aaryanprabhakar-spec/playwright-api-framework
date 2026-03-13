@@ -3,8 +3,8 @@ import {test,expect}from '@playwright/test'
 test('tal',async({request})=>{
     const response=await request.post('https://prodms.sprouts.ai/ui/getCustomizedTalAccountDetails',{
         headers:{
-            'Authorization':'Bearer eyJhbGciOiJIUzUxMiJ9.eyJlbWFpbCI6ImFibWFkbWluQHNwcm91dHMuYWkiLCJmaXJzdE5hbWUiOiJTcHJvdXRzIiwibGFzdE5hbWUiOiJBZG1pbiIsIm1pZGRsZU5hbWUiOiIiLCJvcmdhbmlzYXRpb25JZCI6MSwicm9sZXMiOiJTdXBlcmFkbWluIiwicGVybWlzc2lvbiI6IiIsIm9yZ2FuaXphdGlvbk5hbWUiOiJTcHJvdXRzIiwib3JnYW5pemF0aW9uVW5pcXVlSUQiOiI1NGVlNjhlMmY4MTYyNThmNzQyNGNlY2E4MTcxNDU0ZCIsInN1YiI6ImFibWFkbWluQHNwcm91dHMuYWkiLCJpYXQiOjE3NzMzOTQ4NDksImV4cCI6MTc3MzQwMjA0OX0._nkPifPT9yjXKp8Te3HkOciJOicmOKz589qiicym67P2erDg_BVEYsj6Z2n4hr1Sy8n8oExBxRsUR5ggC9uxeQ'
-        },
+            'Authorization':'Bearer eyJhbGciOiJIUzUxMiJ9.eyJlbWFpbCI6IjRkZWNAeW9wbWFpbC5jb20iLCJmaXJzdE5hbWUiOiJBcnlhbiIsImxhc3ROYW1lIjoiUHJhYmhha2FyIiwib3JnYW5pc2F0aW9uSWQiOjM5NTcsInJvbGVzIjoiQWRtaW4iLCJwZXJtaXNzaW9uIjoiIiwib3JnYW5pemF0aW9uTmFtZSI6IjRkZWNfdGVzdCIsIm9yZ2FuaXphdGlvblVuaXF1ZUlEIjoiNWIyZGVlOWNmNjg4Mzg4MTQ2ZThkOGQ4YmNmYWE5NjIiLCJzdWIiOiI0ZGVjQHlvcG1haWwuY29tIiwiaWF0IjoxNzczNDAxNTY5LCJleHAiOjE3NzM0MDg3Njl9.jjYfcooV00xTD1_cHCWhDVBM1JeSj28L1AkDfHNMq8n-ETXc0xAMhkiS0JtD3E_nsQiqq4A69Mo7uxoLCWkn_A'
+                },
         data:{
                 "uniqueID": "d4fb195ba7472d37d469c9a53a5446d8",
                 "emailID": "abmadmin@sprouts.ai",
